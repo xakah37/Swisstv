@@ -78,6 +78,8 @@ https://tvradiozap.eu/833
 https://tvradiozap.eu/704
 #EXTINF:-1 tvg-id="FRBC4000001IO" tvg-name="Destination Nature" tvg-logo="https://images.samsung.com/is/image/samsung/assets/fr/smart-tv/samsung-tv-plus/all-channels/Destination_Nature_1000x1000_Circle_300_DPI-20220915-141455.png?$330_186_PNG$" tvg-country="France" group-title="Documentaires",Destination Nature
 https://tvradiozap.eu/910
+#EXTINF:-1 tvg-id="CrimeDistrict.fr@SD" tvg-logo="https://i.imgur.com/WQJ6Lbk.png" tvg-country="FR" tvg-language="French" group-title="documentary",CRIME DISTRICT
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rmcdecouverte.fr" tvg-logo="https://picserve.netplus.ch/channels/rmcdecouverte.png" group-title="Documentaires",RMC DECOUVERTE HD
 https://viamotionhsi.netplus.ch/live/eds/rmcdecouverte/browser-dash/rmcdecouverte.mpd
 #EXTINF:-1 tvg-id="FR: Drive TV" tvg-name="Drive TV" tvg-logo="https://tvradiozap.eu/tv/logos/drive.jpg" tvg-country="France" group-title="Documentaires",Drive TV
@@ -106,8 +108,6 @@ https://tvradiozap.eu/1293
 https://tvradiozap.eu/81
 #EXTINF:-1  tvg-name="100% Docs Crime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD39000064E_20251118T015629SQUARE.png" tvg-country="France" group-title="Documentaires",100% Docs Crime
 https://tvradiozap.eu/1545
-#EXTINF:-1  tvg-name="Love Crime & History" tvg-logo="https://images.plex.tv/photo?size=small-120&scale=3&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F6f2c8bea-d8e2-4d2f-b72d-af7539f1f435%2FLogo_Love_Crime_History_1500x1000_DarkBackground_-_David_Mar__n.png" tvg-country="France" group-title="Documentaires",Love Crime & History
-https://tvradiozap.eu/262
 #EXTINF:-1 tvg-id="FR3600005C7" tvg-name="Voyages et Saveurs" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/featuredImage_1749650211199.jpg?auto=&ixlib=react-9.1.5&w=448&h=248&dpr=2&q=20" tvg-country="France" group-title="Documentaires",Voyages et Saveurs
 https://tvradiozap.eu/1045
 #EXTINF:-1 tvg-id="Lessecretsdenosregions.fr" tvg-name="Les secrets de nos régions" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/bf4a91c7-9a64-4071-af09-fa4646c4005d-width200-quality90.jpeg" tvg-country="France" group-title="Documentaires",Les secrets de nos régions
@@ -733,4 +733,5 @@ https://mvg-mv-cl-wedotv.otteravision.com/mvg/mv_cl/mv_cl_1080.m3u8
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/tracks-v4a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="atv.de" group-title="Other's",atv HD
 http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
-#EXTINF
+#EXTINF:-1  tvg-name="Love Crime & History" tvg-logo="https://images.plex.tv/photo?size=small-120&scale=3&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F6f2c8bea-d8e2-4d2f-b72d-af7539f1f435%2FLogo_Love_Crime_History_1500x1000_DarkBackground_-_David_Mar__n.png" tvg-country="France" group-title="Documentaires",Love Crime & History
+https://tvradiozap.eu/262
